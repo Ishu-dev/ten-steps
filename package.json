@@ -1,0 +1,1 @@
+{"name":"ten-steps","version":"1.0.0","type":"module","private":true,"license":"MIT","scripts":{"test":"node --test tests/*.test.mjs"}}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten Steps: why a 95% agent finishes 60% of jobs</title>
+<meta name="description" content="A marble run that shows why an AI agent that is right 95% of the time on each step gets only 60% of ten-step jobs right, and what checks and retries change.">
+<meta property="og:title" content="Ten Steps"><meta property="og:description" content="Right 95% of the time per step. 60% of jobs come out right. Roll the marbles and see why."><meta property="og:image" content="https://ishu-dev.github.io/ten-steps/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f7b7c8'/><circle cx='16' cy='16' r='10' fill='%231fa37a'/><circle cx='12' cy='12' r='3' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<section class="talk">
+  <h1>Ten Steps</h1>
+  <p class="say" id="say" aria-live="polite"></p>
+  <div class="sets" role="group" aria-label="Ready-made settings" id="sets"></div>
+  <form onsubmit="return false">
+    <div id="main"></div>
+    <label class="tick"><input type="checkbox" id="check"> Check every step</label>
+    <div id="more"></div>
+  </form>
+  <p class="note" id="note"></p>
+</section>
+<section class="run"><canvas id="c" role="img" aria-label="Marbles rolling through the steps into three jars"></canvas><button id="go" type="button">Roll 100 more</button></section>
+</main>
+<footer><p>Each marble is one job. It turns red at the first mistake nobody catches. The jars show 100 jobs played by chance, so they wobble around the exact odds in the text. Real steps are rarely independent, which is what "mistakes that come back" stands for. <a href="https://github.com/Ishu-dev/ten-steps">Code and maths</a></p></footer>
+<script type="module" src="app.js"></script></body></html>
